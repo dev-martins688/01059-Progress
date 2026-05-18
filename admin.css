@@ -1,0 +1,95 @@
+.admin-profile {
+  background: rgba(255, 255, 255, .08);
+}
+
+.admin-profile .pmatric {
+  color: rgba(255, 255, 255, .7);
+  font-size: .82rem;
+}
+
+.admin-panel-form-row {
+  display: grid;
+  grid-template-columns: 1.3fr .9fr;
+  gap: 24px;
+}
+
+.panel-half {
+  min-width: 0;
+}
+
+.panel-subheader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.panel-subheader h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.panel-subheader input,
+.panel-subheader select,
+.admin-form-grid input,
+.admin-form-grid select {
+  width: 100%;
+  border: 1px solid var(--gray-200);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  background: white;
+}
+
+.admin-form-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.form-group {
+  display: grid;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: .95rem;
+  color: var(--gray-700);
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.btn-action {
+  border: none;
+  background: #edf2f7;
+  color: var(--gray-700);
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+
+.btn-delete {
+  background: #fde2e2;
+  color: #991b1b;
+}
+
+.grade-preview {
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  border: 1px solid var(--gray-200);
+  background: var(--gray-100);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+@media(max-width: 992px) {
+  .admin-panel-form-row {
+    grid-template-columns: 1fr;
+  }
+}
